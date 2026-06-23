@@ -1,0 +1,23 @@
+# AI Jailbreak Detector — Dependencies
+# Install: pip install -r requirements.txt
+
+# Data collection (Week 1)
+requests>=2.31.0
+
+# Embeddings (Week 2)
+sentence-transformers>=2.7.0
+
+# Vector store (Week 2)
+chromadb>=0.5.0
+
+# ML (Week 3)
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# LLM judge (Week 3)
+anthropic>=0.25.0
+openai>=1.30.0
+
+# Demo UI (Week 4)
+streamlit>=1.35.0
